@@ -151,4 +151,4 @@ version = "0.52"
 optional = true
 
 [target."cfg(windows)".dev-dependencies.windows-bindgen]
-version = "0.52"
+version = "0.66"
